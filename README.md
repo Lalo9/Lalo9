@@ -5,7 +5,7 @@ Estudante de Ciência da Computação
 <p> <a href="https://www.linkedin.com/in/SEU_LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a> <a href="mailto:SEU_EMAIL@exemplo.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail"></a> </p> <hr>
 👋 Sobre mim
 
-Sou Lucas Aguiar da Silva, estudante de Ciência da Computação na Universidade Municipal de São Caetano do Sul (USCS), no 6º semestre. Tenho interesse em desenvolvimento de software, Inteligência Artificial, bancos de dados e automação.
+Sou Lucas Aguiar da Silva, estudante de Ciência da Computação na Universidade Municipal de São Caetano do Sul (USCS). Tenho interesse em desenvolvimento de software, Inteligência Artificial, bancos de dados e automação.
 
 Este perfil reúne meus projetos acadêmicos, materiais de estudo e experimentos, sempre com foco em aprendizado, boas práticas e uso responsável da tecnologia.
 
