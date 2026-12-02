@@ -25,5 +25,5 @@ Código simples e legível
 Documentação clara
 Ética e uso responsável de tecnologia
 Aprendizado contínuo
-📊 Estatísticas
+
 <p><i>Perfil em evolução contínua.</i></p>
